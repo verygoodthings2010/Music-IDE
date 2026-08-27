@@ -1,0 +1,11 @@
+[package]
+name = "music-dsl"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+music-ir = { path = "../music-ir" }
+music-engine = { path = "../music-engine" }
+music-time = { path = "../music-time" }
+
+[dev-dependencies]
+music-midi = { path = "../music-midi" }

@@ -1,0 +1,8 @@
+[package]
+name = "music-engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+music-time = { path = "../music-time" }
+music-ir = { path = "../music-ir" }

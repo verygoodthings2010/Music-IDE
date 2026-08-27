@@ -1,0 +1,10 @@
+[package]
+name = "music-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+music-ir = { path = "../music-ir" }
+music-engine = { path = "../music-engine" }
+music-dsl = { path = "../music-dsl" }
+music-midi = { path = "../music-midi" }

@@ -1,0 +1,9 @@
+[package]
+name = "music-midi"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+music-ir = { path = "../music-ir" }
+music-time = { path = "../music-time" }
+midly = "0.5.3"

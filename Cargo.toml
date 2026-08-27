@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "crates/music-time",
+    "crates/music-ir",
+    "crates/music-engine",
+    "crates/music-dsl",
+    "crates/music-midi", "crates/music-cli"
+]
+resolver = "2"
